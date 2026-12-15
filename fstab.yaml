@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: https://guides.adobe.com/eds-workers/your-user-name/your-repo-name/main/docs
+    url: https://content.da.live/gsach012/myedstestsite/
     type: markup
 
