@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: https://content.da.live/gsach012/myedstestsite
+    url: https://da.live/#/gsach012/myedstestsite
     type: markup
 
